@@ -24,10 +24,10 @@ Mon objectif : devenir **développeur Full Stack**, en maîtrisant le front-end 
 | [Corco — Application Étudiant](https://github.com/OLAYODE-Ilerioluwa/Corco---ApplicationEtudiant) 🚧 | Application étudiante avec front-end et back-end *(en cours)* |
 | [Site MexiGo](https://github.com/OLAYODE-Ilerioluwa/Site_Mexigo) | Site vitrine pour le restaurant MexiGo |
 | [Site Vitrine](https://github.com/OLAYODE-Ilerioluwa/Site_Vitrine) | Site vitrine |
-| [Ascension — Jeu RPG](https://github.com/OLAYODE-Ilerioluwa/Ascension-Jeu-RPG) 🚧 | Jeu RPG *(en cours)* |
+| [Ascension — Jeu RPG](https://github.com/OLAYODE-Ilerioluwa/Ascension-Jeu-RPG) 🚧 | Jeu RPG Unity *(en cours)* |
 | [Jeu Héros](https://github.com/OLAYODE-Ilerioluwa/Jeu-Heros) | Jeu |
 | [Jeu de la Duellete](https://github.com/OLAYODE-Ilerioluwa/Jeu-de-la-Duellete) | Jeu |
-| [Todo List](https://github.com/OLAYODE-Ilerioluwa/Todo-List) 🚧 | Application de gestion de tâches *(en cours)* |
+| [Todo List](https://github.com/OLAYODE-Ilerioluwa/Todo-List) 🚧 | Application de gestion de tâches |
 | [Exercice SOW](https://github.com/OLAYODE-Ilerioluwa/EXERCICE-SOW) | Exercice pratique |
 
 ## 📫 Me contacter
