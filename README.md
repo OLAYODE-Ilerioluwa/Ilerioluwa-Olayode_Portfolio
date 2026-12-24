@@ -27,7 +27,7 @@ Mon objectif : devenir **développeur Full Stack**, en maîtrisant le front-end 
 | [Jeu RPG](https://github.com/OLAYODE-Ilerioluwa/ProjetX) 🚧 | Jeu RPG Unity *(en cours)* |
 | [Jeu Héros](https://github.com/OLAYODE-Ilerioluwa/Jeu-Heros) | Jeu |
 | [Jeu de la Duellete](https://github.com/OLAYODE-Ilerioluwa/Jeu-de-la-Duellete) | Jeu |
-| [Todo List](https://github.com/OLAYODE-Ilerioluwa/Todo-List) 🚧 | Application de gestion de tâches |
+| [Todo List](https://github.com/OLAYODE-Ilerioluwa/Todo-List)  | Application de gestion de tâches |
 | [Exercice SOW](https://github.com/OLAYODE-Ilerioluwa/EXERCICE-SOW) | Exercice pratique |
 
 ## 📫 Me contacter
